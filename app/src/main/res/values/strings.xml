@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Мій словник</string>
+    <string name="words_count">Слів у словнику: %1$d</string>
+</resources>
